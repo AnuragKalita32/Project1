@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monastery360 - Explore Sikkim's Monasteries</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Leaflet CSS (in <head>) -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<!-- Leaflet markercluster CSS -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css" />
+
+<!-- Leaflet JS (before your script.js) -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<!-- MarkerCluster plugin -->
+<script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster-src.js"></script>
+
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <h1>Monastery360</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#tour">Virtual Tour</a>
+      <a href="#map">Map</a>
+      <a href="#archives">Archives</a>
+      <a href="#Cab_Services">Cabs</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h2 style="color: white;">Welcome to Monastery360</h2>
+    <p style="color: white;">Explore the rich cultural and spiritual heritage of Sikkim's monasteries through virtual tours, archives, and cultural events.</p>
+  </section>
+
+  <!-- Map Section -->
+  <section id="map">
+  <h2 style="color: white;">Interactive Monastery Map</h2>
+  <div id="monasteryMap"></div>
+</section>
+
+  <!-- Archives Section -->
+  <section id="archives">
+    <h2 style="color: white;">Digital Archives</h2>
+    <div class="gallery">
+      <img src="scripts.jpg" alt="Ancient Manuscript">
+      <img src="mural.jpg" alt="Monastery Mural">
+    </div>
+  </section>
+
+  <!-- 🔹 Ancient Manuscripts Section -->
+<div id="manuscripts">
+  <h3 style="color: white;">Ancient Manuscripts Collection</h3>
+
+  <!-- Search and Filter -->
+  <input type="text" id="searchBar" placeholder="Search manuscripts...">
+  <select id="filterType">
+    <option value="all">All Types</option>
+    <option value="scroll">Scrolls</option>
+    <option value="mural">Murals</option>
+    <option value="text">Texts</option>
+  </select>
+
+  <!-- Manuscripts Gallery -->
+  <div class="archive-gallery" id="archiveGallery">
+    <div class="archive-card" data-type="scroll">
+      <img src="assets/manuscript1.jpg" alt="Ancient Scroll">
+      <h4>Scroll of Rumtek</h4>
+      <p>17th-century scroll preserved in Rumtek Monastery.</p>
+    </div>
+
+    <div class="archive-card" data-type="text">
+      <img src="assets/manuscript2.jpg" alt="Buddhist Text">
+      <h4>Sutra Collection</h4>
+      <p>Rare Buddhist Sutras written in Tibetan script.</p>
+    </div>
+
+    <div class="archive-card" data-type="mural">
+      <img src="assets/monastery1.jpg" alt="Monastery Mural">
+      <h4>Pemayangtse Mural</h4>
+      <p>A preserved wall painting from Pemayangtse Monastery.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Modal for viewing manuscripts -->
+<div id="archiveModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="modalImg">
+  <div id="modalCaption"></div>
+</div>
+
+
+  <!-- Calendar Section -->
+  <section id="calendar">
+    <h2 style="color: white;">Cultural Calendar</h2>
+    <div class="calendar-slideshow">
+        <img src="Losar-Festival-Sikkim.jpg" class="slide active" alt="Losar Festival">
+        <img src="Losar-Festival-Ladakh2.jpg" class="slide" alt="Losar Festival">
+        <img src="saga.jpg" class="slide" alt="Saga Dawa">
+        <img src="saga2.jpg" class="slide" alt="Saga Dawa">
+        <img src="drupka.jpg" class="slide" alt="Pang Lhabsol">
+        <img src="drupka2.jpg" class="slide" alt="Pang Lhabsol">
+    </div>
+
+  <div class="slide-caption" id="slideCaption">
+    <h3 style="color: white;">Losar Festival</h3>
+    <p style="color: white;">2nd March 2025 – Rumtek Monastery</p>
+  </div>
+  </section>
+
+  <footer>
+    <p style="color: white;">© 2025 Monastery360 | Preserving Heritage Digitally</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

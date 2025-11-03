@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Rumtek Monastery",
+    "lat": 27.28861,
+    "lng": 88.56139,
+    "location_text": "Near Gangtok, East Sikkim",
+    "description": "Seat of the Karma Kagyu school."
+  },
+  {
+    "name": "Pemayangtse Monastery",
+    "lat": 27.303,
+    "lng": 88.251,
+    "location_text": "Pelling / Gyalshing, West Sikkim",
+    "description": "One of the oldest monasteries in Sikkim."
+  },
+  {
+    "name": "Enchey Monastery",
+    "lat": 27.33475,
+    "lng": 88.61799,
+    "location_text": "Gangtok, East Sikkim",
+    "description": "Small monastery overlooking Gangtok."
+  },
+  {
+    "name": "Dubdi Monastery (Yuksom)",
+    "lat": 27.067,
+    "lng": 88.467,
+    "location_text": "Yuksom, West Sikkim",
+    "description": "Founded in 1701, first monastery of Sikkim."
+  },
+  {
+    "name": "Tashiding Monastery",
+    "lat": 27.136,
+    "lng": 88.207,
+    "location_text": "Tashiding, West Sikkim",
+    "description": "Important Nyingma monastery (Bumchu festival)."
+  },
+  {
+    "name": "Phodong Monastery",
+    "lat": 27.416786,
+    "lng": 88.582944,
+    "location_text": "North Sikkim",
+    "description": "Home to ~260 monks and ancient murals."
+  },
+  {
+    "name": "Ralang Monastery (Karma Rabtenling)",
+    "lat": 27.325734,
+    "lng": 88.195123,
+    "location_text": "Ravangla / Namchi area, South Sikkim",
+    "description": "Famous for festivals and thangka collection."
+  },
+  {
+    "name": "Sanga Choeling Monastery",
+    "lat": 27.295,
+    "lng": 88.215,
+    "location_text": "Near Pelling, West Sikkim",
+    "description": "Ancient Nyingma monastery on ridge above Pelling."
+  },
+  {
+    "name": "Labrang Monastery",
+    "lat": 27.32,
+    "lng": 88.02,
+    "location_text": "East/central Sikkim (approx)",
+    "description": "One of the well-known smaller monasteries."
+  },
+  {
+    "name": "Khecheopalri (near Khecheopalri Lake & Monastery)",
+    "lat": 27.308,
+    "lng": 88.184,
+    "location_text": "West Sikkim (Khecheopalri area)",
+    "description": "Holy lake and nearby monastery (wish-fulfilling lake)."
+  },
+  {
+    "name": "Lingdum Monastery",
+    "lat": 27.212,
+    "lng": 88.397,
+    "location_text": "Near Ranka/Gangtok area (approx)",
+    "description": "Modern monastery known for teachings."
+  },
+  {
+    "name": "Kartok Monastery",
+    "lat": 27.24,
+    "lng": 88.19,
+    "location_text": "West of Gangtok (approx)",
+    "description": "Important local monastery."
+  },
+  {
+    "name": "Phensang Monastery",
+    "lat": 27.23,
+    "lng": 88.61,
+    "location_text": "East Sikkim (approx)",
+    "description": "Regional monastery."
+  },
+  {
+    "name": "Rinchenpong Monastery",
+    "lat": 27.228,
+    "lng": 88.20,
+    "location_text": "Rinchenpong, West Sikkim",
+    "description": "Scenic hill-top monastery near Rinchenpong."
+  },
+  {
+    "name": "Pemyangtse (alias repeat check)",
+    "lat": 27.303,
+    "lng": 88.251,
+    "location_text": "Pelling",
+    "description": "Duplicate entry placeholder (avoid in final data)."
+  },
+  {
+    "name": "Namchi Ralang (alt)",
+    "lat": 27.167,
+    "lng": 88.359,
+    "location_text": "Namchi / South Sikkim",
+    "description": "Regional monastery near Namchi."
+  },
+  {
+    "name": "Dzing (example smaller gompa)",
+    "lat": 27.35,
+    "lng": 88.50,
+    "location_text": "Example — replace with accurate coords",
+    "description": "Placeholder for smaller gompa; geocode the final list."
+  },
+  {
+    "name": "Tashiding (duplicate check)",
+    "lat": 27.136,
+    "lng": 88.207,
+    "location_text": "Tashiding area",
+    "description": "Duplicate placeholder — remove duplicates."
+  },
+  {
+    "name": "Gonjang Monastery",
+    "lat": 27.29,
+    "lng": 88.58,
+    "location_text": "Near Gangtok",
+    "description": "Small monastery near Gangtok."
+  },
+  {
+    "name": "Niling Monastery",
+    "lat": 27.38,
+    "lng": 88.46,
+    "location_text": "North/central Sikkim",
+    "description": "Add correct coordinates when available."
+  }
+]
